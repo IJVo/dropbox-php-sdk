@@ -163,7 +163,7 @@ class OAuth2Client
         //Fetch the Response (DropboxRawResponse)
         $response = $this->getClient()
         ->getHttpClient()
-        ->send($uri, "POST", null);
+        ->send($uri, "POST", "");
 
         //Fetch Response Body
         $body = $response->getBody();
